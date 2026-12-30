@@ -1,0 +1,106 @@
+{
+  "temporal_test": {
+    "split_timestamp": "2018-05-17T00:28:38Z",
+    "train_rows": 773,
+    "test_rows": 298,
+    "flagged_post_hoc_excluded_fields": [
+      "follower_count_later",
+      "collected_at",
+      "views",
+      "likes",
+      "comments",
+      "shares",
+      "engagement_rate"
+    ],
+    "mae_log_views": 0.4467,
+    "rmse_log_views": 0.6028,
+    "coverage_80_actual": 0.8557,
+    "coverage_80_real_subset": 0.865,
+    "coverage_80_sim_subset": 0.75,
+    "mean_interval_width_log": 1.7823
+  },
+  "baselines": {
+    "influencer_intel_quantile_gbdt": {
+      "mae": 0.4467,
+      "rmse": 0.6028,
+      "coverage_80": 0.8557,
+      "mean_width_log": 1.7823
+    },
+    "creator_recent_average": {
+      "mae": 0.4491,
+      "rmse": 0.6464,
+      "coverage_80": 0.7584,
+      "mean_width_log": 1.4079
+    },
+    "llm_zero_shot_heuristic": {
+      "mae": 0.5907,
+      "rmse": 0.7853,
+      "coverage_80": 0.557,
+      "mean_width_log": 1.1,
+      "note": "Simulated zero-shot follower-tier guess without historical creator quantile features"
+    }
+  },
+  "calibration_curve": [
+    {
+      "nominal": 0.1,
+      "empirical": 0.0436
+    },
+    {
+      "nominal": 0.25,
+      "empirical": 0.2919
+    },
+    {
+      "nominal": 0.5,
+      "empirical": 0.4832
+    },
+    {
+      "nominal": 0.75,
+      "empirical": 0.6879
+    },
+    {
+      "nominal": 0.9,
+      "empirical": 0.8993
+    }
+  ],
+  "failure_report": {
+    "total_test_samples": 298,
+    "misses_outside_80_interval": 43,
+    "misses_above_p90_viral_spikes": 30,
+    "misses_below_p10_underperformance": 13,
+    "honest_note": "Out of 298 held-out future posts, 30 viral outliers exceeded P90 and 13 underperformed P10. Raw views of generic mega-channels can exceed niche creator raw views, which is why the memo reports raw-view trade-offs honestly alongside niche engagement."
+  },
+  "plan_backtest": {
+    "underwritten_spend_inr": 842000,
+    "underwritten_realized_views": 2289485,
+    "underwritten_realized_engagements": 109171,
+    "underwritten_views_per_1k_inr": 2719.1,
+    "top_follower_spend_inr": 840000,
+    "top_follower_realized_views": 4338338,
+    "top_follower_realized_engagements": 28464,
+    "top_follower_views_per_1k_inr": 5164.7,
+    "where_plan_wins": "Higher creator diversification (5 vs 1), higher realized engagements, and 40/45/15 staged downside gating.",
+    "where_plan_loses": "Top-Follower Baseline captures higher raw unadjusted views when a single generic mega-channel is priced at the \u20b94.2L SIM cap."
+  },
+  "ablation": {
+    "original_creators": [
+      "C-038",
+      "C-049",
+      "C-050",
+      "C-053",
+      "C-056"
+    ],
+    "shuffled_creators": [
+      "C-031",
+      "C-041",
+      "C-050",
+      "C-052",
+      "C-053",
+      "C-060"
+    ],
+    "creator_jaccard_similarity": 0.222,
+    "budget_reallocated_inr": 474000,
+    "budget_reallocated_pct": 47.4,
+    "expected_p50_shift_pct": 29.6,
+    "proved_model_drives_plan": true
+  }
+}

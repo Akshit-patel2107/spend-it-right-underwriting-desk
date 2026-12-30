@@ -1,0 +1,46 @@
+{
+  "model_version": "intel-quantile-v1.0.0",
+  "trend_model_version": "trend-scout-gbr-v1.0.0",
+  "auditor_model_version": "auditor-iforest-v1.0.0",
+  "estimator_backend": "sklearn.HistGradientBoostingRegressor (LightGBM-algorithm quantile GBDT)",
+  "trained_at": "2026-12-30T07:48:07Z",
+  "temporal_split_timestamp": "2018-05-17T00:28:38Z",
+  "train_rows": 773,
+  "test_rows": 298,
+  "cqr_margin_log": 0.2743,
+  "temporal_test_metrics": {
+    "mae_log_views": 0.4467,
+    "rmse_log_views": 0.6028,
+    "interval_80_coverage": 0.8557
+  },
+  "pre_post_features": [
+    "creator_recent_median_log_views",
+    "creator_recent_iqr_log_views",
+    "creator_recent_last_log_views",
+    "creator_recent_trend_slope",
+    "creator_recent_median_eng",
+    "creator_post_count_prior",
+    "posting_cadence_days",
+    "content_type_code",
+    "log_followers_before",
+    "topic_trend_score",
+    "caption_len",
+    "has_tutorial_kw",
+    "has_review_kw",
+    "cap_emb_0",
+    "cap_emb_1",
+    "cap_emb_2",
+    "cap_emb_3",
+    "cap_emb_4",
+    "cap_emb_5"
+  ],
+  "flagged_post_hoc_excluded_fields": [
+    "follower_count_later",
+    "collected_at",
+    "views",
+    "likes",
+    "comments",
+    "shares",
+    "engagement_rate"
+  ]
+}

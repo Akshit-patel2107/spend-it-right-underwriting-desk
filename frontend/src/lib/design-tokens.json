@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Spend It Right",
+    "subBrand": "The Campaign Underwriting Desk",
+    "ecosystem": "Live2.ai · EnCode 2027 · UDGAM · E-Cell IIT Guwahati",
+    "tagline": "Every rupee is a hypothesis.",
+    "corePromise": "Don't buy creators. Underwrite the campaign.",
+    "mantra": [
+      "Evidence over hype",
+      "Ranges over scores",
+      "Tranches over lump sums",
+      "Verification over accusation"
+    ]
+  },
+  "colors": {
+    "archival": {
+      "paperCanvas": "#F4F2ED",
+      "memoSheet": "#F7F3E8",
+      "vellumNote": "#EAE3D2",
+      "hairline": "#D6CFC2"
+    },
+    "obsidianAndInk": {
+      "obsidianVoid": "#08080A",
+      "surfaceDark": "#121216",
+      "carbonInk": "#111114",
+      "secondaryInk": "#57534E"
+    },
+    "semanticAccents": {
+      "vermilionStamp": "#C83E2B",
+      "cobaltGlint": "#2F6FED",
+      "cobaltGlow": "#4F8CFF",
+      "auditTrusted": "#1F8A5B",
+      "auditVerify": "#C47F1A",
+      "auditHighRisk": "#B8323C"
+    }
+  },
+  "typography": {
+    "displaySerif": "Instrument Serif",
+    "heroImpact": "Archivo Black",
+    "uiBody": "Inter",
+    "forensicMono": "JetBrains Mono",
+    "scale": {
+      "heroP50": { "size": "40px", "lineHeight": "1.05", "tracking": "-0.02em" },
+      "intervalRange": { "size": "14px", "lineHeight": "1.35", "tracking": "0em" },
+      "forensicLabel": { "size": "10px", "lineHeight": "1.2", "tracking": "0.14em" }
+    }
+  },
+  "motion": {
+    "springTactile": { "type": "spring", "stiffness": 140, "damping": 22, "mass": 1.1 },
+    "springSnap": { "type": "spring", "stiffness": 280, "damping": 24 },
+    "timingsMs": {
+      "dossierAssembly": 520,
+      "orbitalDraw": 800,
+      "cardStagger": 80,
+      "budgetCompression": 480,
+      "stampImpact": 260
+    }
+  }
+}

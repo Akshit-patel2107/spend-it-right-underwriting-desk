@@ -1,0 +1,966 @@
+{
+  "label": "SIM",
+  "note": "Simulated INR creator rate cards, turnaround, and brand safety constraints for underwriting optimization.",
+  "currency": "INR",
+  "creators": [
+    {
+      "creator_id": "C-001",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "entertainment",
+        "youth",
+        "culture",
+        "tech"
+      ],
+      "cost_per_post_inr": 104000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-002",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "sunscreen",
+        "entertainment",
+        "tech",
+        "youth"
+      ],
+      "cost_per_post_inr": 48000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-003",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "entertainment",
+        "youth",
+        "culture"
+      ],
+      "cost_per_post_inr": 131000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-004",
+      "archetype": "Tech & Product Review",
+      "primary_topics": [
+        "tech",
+        "gadgets",
+        "review",
+        "productivity"
+      ],
+      "cost_per_post_inr": 159000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-005",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "entertainment",
+        "youth",
+        "culture",
+        "tech"
+      ],
+      "cost_per_post_inr": 173000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-006",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "entertainment",
+        "youth",
+        "culture",
+        "tech"
+      ],
+      "cost_per_post_inr": 387000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-007",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "routine",
+        "entertainment",
+        "youth"
+      ],
+      "cost_per_post_inr": 81000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-008",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "routine",
+        "entertainment",
+        "youth"
+      ],
+      "cost_per_post_inr": 183000,
+      "max_posts": 2,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-009",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "entertainment",
+        "youth",
+        "culture",
+        "tech"
+      ],
+      "cost_per_post_inr": 223000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-010",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "entertainment",
+        "youth",
+        "culture"
+      ],
+      "cost_per_post_inr": 111000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-011",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "routine",
+        "skincare",
+        "beauty",
+        "howto"
+      ],
+      "cost_per_post_inr": 420000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-012",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "skincare",
+        "beauty",
+        "howto",
+        "routine"
+      ],
+      "cost_per_post_inr": 394000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-013",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "skincare",
+        "beauty",
+        "routine",
+        "fitness"
+      ],
+      "cost_per_post_inr": 156000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-014",
+      "archetype": "Tech & Product Review",
+      "primary_topics": [
+        "tech",
+        "gadgets",
+        "review",
+        "productivity"
+      ],
+      "cost_per_post_inr": 357000,
+      "max_posts": 2,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-015",
+      "archetype": "Tech & Product Review",
+      "primary_topics": [
+        "tech",
+        "gadgets",
+        "review",
+        "productivity"
+      ],
+      "cost_per_post_inr": 132000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-016",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "college",
+        "education",
+        "study",
+        "career"
+      ],
+      "cost_per_post_inr": 215000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-017",
+      "archetype": "Tech & Product Review",
+      "primary_topics": [
+        "tech",
+        "gadgets",
+        "review",
+        "productivity"
+      ],
+      "cost_per_post_inr": 185000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-018",
+      "archetype": "Campus Comedy & Culture",
+      "primary_topics": [
+        "tech",
+        "comedy",
+        "campus",
+        "relatable"
+      ],
+      "cost_per_post_inr": 105000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-019",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 110000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-020",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "entertainment",
+        "youth",
+        "culture"
+      ],
+      "cost_per_post_inr": 166000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-021",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "fitness",
+        "skincare",
+        "routine",
+        "beauty"
+      ],
+      "cost_per_post_inr": 113000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-022",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "college",
+        "education",
+        "study",
+        "career"
+      ],
+      "cost_per_post_inr": 64000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-023",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "college",
+        "tech",
+        "education",
+        "study"
+      ],
+      "cost_per_post_inr": 79000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-024",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "college",
+        "education",
+        "study",
+        "tech"
+      ],
+      "cost_per_post_inr": 84000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-025",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "routine",
+        "tech",
+        "skincare",
+        "beauty"
+      ],
+      "cost_per_post_inr": 77000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-026",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "tech",
+        "education",
+        "college",
+        "study"
+      ],
+      "cost_per_post_inr": 35000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-027",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "routine",
+        "entertainment",
+        "youth"
+      ],
+      "cost_per_post_inr": 151000,
+      "max_posts": 2,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-028",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "college",
+        "education",
+        "study",
+        "tech"
+      ],
+      "cost_per_post_inr": 65000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-029",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "education",
+        "college",
+        "study",
+        "career"
+      ],
+      "cost_per_post_inr": 55000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-030",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 184000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-031",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "education",
+        "college",
+        "study",
+        "career"
+      ],
+      "cost_per_post_inr": 102000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-032",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "routine",
+        "skincare",
+        "beauty",
+        "howto"
+      ],
+      "cost_per_post_inr": 102000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-033",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 159000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-034",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 420000,
+      "max_posts": 2,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-035",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 81000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-036",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "campus",
+        "college",
+        "education",
+        "study"
+      ],
+      "cost_per_post_inr": 64000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-037",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "skincare",
+        "beauty",
+        "howto",
+        "routine"
+      ],
+      "cost_per_post_inr": 137000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-038",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "skincare",
+        "beauty",
+        "howto",
+        "routine"
+      ],
+      "cost_per_post_inr": 99000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-039",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 66000,
+      "max_posts": 3,
+      "turnaround_days": 10,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-040",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 72000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-041",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "tech"
+      ],
+      "cost_per_post_inr": 39000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-042",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "tech"
+      ],
+      "cost_per_post_inr": 340000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-043",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 251000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-044",
+      "archetype": "Youth Lifestyle Vlog",
+      "primary_topics": [
+        "lifestyle",
+        "vlog",
+        "campus",
+        "daily"
+      ],
+      "cost_per_post_inr": 376000,
+      "max_posts": 2,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-045",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "tech",
+        "entertainment",
+        "youth",
+        "culture"
+      ],
+      "cost_per_post_inr": 93000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-046",
+      "archetype": "Youth Entertainment",
+      "primary_topics": [
+        "entertainment",
+        "youth",
+        "culture",
+        "tech"
+      ],
+      "cost_per_post_inr": 72000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-047",
+      "archetype": "Skincare & How-To",
+      "primary_topics": [
+        "skincare",
+        "tech",
+        "routine",
+        "beauty"
+      ],
+      "cost_per_post_inr": 87000,
+      "max_posts": 3,
+      "turnaround_days": 5,
+      "medical_claims_ok": true,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-048",
+      "archetype": "Campus & Education",
+      "primary_topics": [
+        "tech",
+        "routine",
+        "education",
+        "college"
+      ],
+      "cost_per_post_inr": 108000,
+      "max_posts": 3,
+      "turnaround_days": 7,
+      "medical_claims_ok": false,
+      "is_real_posts": true,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-049",
+      "archetype": "Dermat-Adjacent Skincare Tutor",
+      "primary_topics": [
+        "sunscreen",
+        "skincare",
+        "spf",
+        "college"
+      ],
+      "cost_per_post_inr": 95000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": true,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-050",
+      "archetype": "Hostel Skincare & Budget Finds",
+      "primary_topics": [
+        "sunscreen",
+        "college",
+        "finance",
+        "skincare"
+      ],
+      "cost_per_post_inr": 75000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-051",
+      "archetype": "Campus Science & UV Explainer",
+      "primary_topics": [
+        "sunscreen",
+        "spf",
+        "college",
+        "education"
+      ],
+      "cost_per_post_inr": 110000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": true,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-052",
+      "archetype": "College Sports & Outdoor Athlete",
+      "primary_topics": [
+        "fitness",
+        "outdoor",
+        "sunscreen",
+        "college"
+      ],
+      "cost_per_post_inr": 85000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-053",
+      "archetype": "Men's Grooming & Minimalist Routine",
+      "primary_topics": [
+        "skincare",
+        "sunscreen",
+        "routine",
+        "college"
+      ],
+      "cost_per_post_inr": 70000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-054",
+      "archetype": "Beauty Ingredient Fact-Checker",
+      "primary_topics": [
+        "skincare",
+        "sunscreen",
+        "spf",
+        "review"
+      ],
+      "cost_per_post_inr": 130000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": true,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-055",
+      "archetype": "Viral Beauty & Trend Hauls",
+      "primary_topics": [
+        "sunscreen",
+        "skincare",
+        "routine",
+        "college"
+      ],
+      "cost_per_post_inr": 115000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-056",
+      "archetype": "Flash Giveaway & Skincare Shorts",
+      "primary_topics": [
+        "sunscreen",
+        "skincare",
+        "college",
+        "lifestyle"
+      ],
+      "cost_per_post_inr": 90000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-057",
+      "archetype": "Classic Makeup & Glam Transitions",
+      "primary_topics": [
+        "skincare",
+        "lifestyle",
+        "routine"
+      ],
+      "cost_per_post_inr": 105000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-058",
+      "archetype": "Mega Youth Entertainment Star",
+      "primary_topics": [
+        "lifestyle",
+        "entertainment",
+        "college",
+        "skincare"
+      ],
+      "cost_per_post_inr": 420000,
+      "max_posts": 2,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-059",
+      "archetype": "Celebrity Campus Comedy Icon",
+      "primary_topics": [
+        "comedy",
+        "campus",
+        "college",
+        "lifestyle"
+      ],
+      "cost_per_post_inr": 380000,
+      "max_posts": 2,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    },
+    {
+      "creator_id": "C-060",
+      "archetype": "IIT/NIT Campus Hostel Vlogger",
+      "primary_topics": [
+        "college",
+        "campus",
+        "lifestyle",
+        "tech"
+      ],
+      "cost_per_post_inr": 80000,
+      "max_posts": 3,
+      "turnaround_days": 6,
+      "medical_claims_ok": false,
+      "is_real_posts": false,
+      "pricing_label": "SIM"
+    }
+  ]
+}

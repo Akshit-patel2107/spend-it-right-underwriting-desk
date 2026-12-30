@@ -1,0 +1,40 @@
+Spend It Right — Influencer Intel Quantile Model Artefact
+Model Version: intel-quantile-v1.0.0
+Estimator: sklearn.HistGradientBoostingRegressor (LightGBM-algorithm quantile GBDT)
+Trained At: 2026-12-30T07:48:07Z
+Temporal Split Cutoff: 2018-05-17T00:28:38Z
+Train Rows: 773 | Test Rows: 298
+CQR 80% Interval Margin (log views): 0.2743
+Temporal Test MAE (log views): 0.4467
+Temporal Test RMSE (log views): 0.6028
+Temporal Test 80% Coverage: 85.57%
+
+Pre-Post Features Used (strictly causal):
+  - creator_recent_median_log_views
+  - creator_recent_iqr_log_views
+  - creator_recent_last_log_views
+  - creator_recent_trend_slope
+  - creator_recent_median_eng
+  - creator_post_count_prior
+  - posting_cadence_days
+  - content_type_code
+  - log_followers_before
+  - topic_trend_score
+  - caption_len
+  - has_tutorial_kw
+  - has_review_kw
+  - cap_emb_0
+  - cap_emb_1
+  - cap_emb_2
+  - cap_emb_3
+  - cap_emb_4
+  - cap_emb_5
+
+Explicitly Flagged & Excluded Post-Hoc Fields (preventing data leakage):
+  - follower_count_later
+  - collected_at
+  - views
+  - likes
+  - comments
+  - shares
+  - engagement_rate
